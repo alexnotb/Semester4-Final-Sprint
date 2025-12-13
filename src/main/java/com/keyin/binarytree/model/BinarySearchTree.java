@@ -42,6 +42,10 @@ public class BinarySearchTree {
      * Convert the tree to a JSON string representation
      */
     public String toJSON() {
+        if (root == null) {
+            return "{}";
+        }
+        
         ObjectMapper mapper = new ObjectMapper();
         try {
             ObjectNode rootNode = buildJSONTree(root, mapper);
