@@ -141,6 +141,43 @@ Test results:
 - **Failed**: 0
 - **Skipped**: 0
 
+## Application Screenshots
+
+### 1. Enter Numbers Page
+The main interface where users can input numbers to create a binary search tree.
+
+![Enter Numbers Page](screenshots/enter-numbers.png)
+
+**Features:**
+- Clean, modern interface with instructions
+- Input field for comma-separated numbers
+- Form validation with helpful error messages
+- "Create Tree" button to process input
+- "View Previous Trees" button to access history
+
+### 2. Tree Result Page
+Displays the created binary search tree structure in JSON format.
+
+![Tree Result Page](screenshots/tree-result.png)
+
+**Shows:**
+- Confirmation message with tree ID
+- Input numbers used to create the tree
+- Complete tree structure in formatted JSON
+- Navigation options to create another tree or view all trees
+
+### 3. Previous Trees Page
+View all previously created trees stored in the database.
+
+![Previous Trees Page](screenshots/previous-trees.png)
+
+**Features:**
+- List of all stored trees with timestamps
+- Each tree shows input numbers and JSON structure
+- Sorted by most recent first
+- Total count of trees in database
+- "Create New Tree" button for quick access
+
 ## Usage Example
 
 1. Navigate to http://localhost:3000/enter-numbers
